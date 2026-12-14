@@ -1,0 +1,11 @@
+Scene,Description,Ground Truth,Predicted,Person Score,Correct,Observations,Inference (ms),Image File
+1,Person near camera,Person,,,,,,
+2,Person far from camera,Person,,,,,,
+3,Partially visible person,Person,,,,,,
+4,Empty room,No Person,,,,,,
+5,Photograph of a person (no real person in front of camera),No Person,,,,,,
+6,Person in low light,Person,,,,,,
+7,Multiple people,Person,,,,,,
+8,Person sitting,Person,,,,,,
+9,Furniture / background without a person,No Person,,,,,,
+10,Empty room under changing lighting,No Person,Person,0.9492,False,,0.589,captures/scene_10.jpg
